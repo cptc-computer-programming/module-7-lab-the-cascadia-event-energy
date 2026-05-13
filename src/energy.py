@@ -22,6 +22,7 @@ for d in range(1, DISTRICT_COUNT + 1):
         print("*** District 1 (Clover Park) ***")
     else:
         print("*** District 2 (Steilacoom) ***")
+        
 # TODO: For each district, process all time periods.
     for p in range(1, PERIOD_COUNT+1):
         outage_duration = -1
@@ -48,7 +49,7 @@ for d in range(1, DISTRICT_COUNT + 1):
 
         # TODO: Print a final completion message.
         print("Percentage restored:", percent_restored, "\n")
-        
+
         if p == 1:
             print("-- Morning Period --")
         elif p == 2:
